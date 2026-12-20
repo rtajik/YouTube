@@ -2,7 +2,7 @@
 
 ## 🔄 PyTorch Workflow
 
-![PyTorch Workflow](01_a_pytorch_workflow.png)
+![PyTorch Workflow](assets/01_a_pytorch_workflow.png)
 Image source: [learnpytorch](https://www.learnpytorch.io/01_pytorch_workflow/)
 
 
